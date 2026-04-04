@@ -17,7 +17,7 @@ OMDb API (https://www.omdbapi.com/)
 
 ## 🛠️ Technologies Used
 
-* React.js
+
 * JavaScript
 * CSS
 * Fetch API
